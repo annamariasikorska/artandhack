@@ -36,6 +36,19 @@ EXHIBITION: Trasmediale, 2003 (https://transmediale.de/en/programme/i-love-you) 
 
 ???? ASCII Shell Forkbomb (an elegantly written fork bomb designed by Jaromil)
 
+
+__________________________________________________________________
+OTHER
+
+**ART WORK: leakrash #nov2026 by Sogen Handa**
+a deliberately vulnerable website containing 600 million AI-generated fictional personal records as part of an initiative aimed at reducing the value of stolen information traded by cybercriminals
+(https://sogenhanda.com/project-leakrash-nov2026)
+
+"installation also includes a visualisation of incoming network connections and attempted attacks against the website. A display shared by Handa shows a world map with connections directed towards the server, alongside examples of the fictional personal records stored in the database.
+Handa said he developed the project as a media artist rather than as a white-hat hacker or cybersecurity engineer. In a follow-up statement, he acknowledged that the initiative alone could not provide a direct solution to personal information theft.
+He presented the project as a form of social activism intended to introduce alternative approaches to addressing data leaks. Handa has also outlined a broader concept in which more people could publish fictional personal information online, increasing the amount of fabricated data available across the internet."
+(https://www.fashiontimes.co.uk/japanese-artist-600-million-fake-records-cybercrime-1769335)
+
 __________________________________________________________________
 THEORY
 
