@@ -40,8 +40,8 @@ EXHIBITION: Trasmediale, 2003 (https://transmediale.de/en/programme/i-love-you) 
 __________________________________________________________________
 OTHER
 
-**ART WORK: leakrash #nov2026 by Sogen Handa**
-a deliberately vulnerable website containing 600 million AI-generated fictional personal records as part of an initiative aimed at reducing the value of stolen information traded by cybercriminals
+**leakrash #nov2026 by Sogen Handa**
+ART WORK: a deliberately vulnerable website containing 600 million AI-generated fictional personal records as part of an initiative aimed at reducing the value of stolen information traded by cybercriminals
 (https://sogenhanda.com/project-leakrash-nov2026)
 
 "installation also includes a visualisation of incoming network connections and attempted attacks against the website. A display shared by Handa shows a world map with connections directed towards the server, alongside examples of the fictional personal records stored in the database.
